@@ -1,0 +1,7 @@
+LIBRARY IEEE;
+USE IEEE.STD_LOGIC_1164.ALL;
+
+ENTITY or_port IS
+	PORT(
+	);
+END or_port;
